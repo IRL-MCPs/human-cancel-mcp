@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "human-cancel": {
+      "type": "http",
+      "url": "https://humancancel.com/mcp"
+    }
+  }
+}

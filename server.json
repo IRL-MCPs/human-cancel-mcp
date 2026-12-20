@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.IRL-MCPs/human-cancel-mcp",
+  "description": "Real human advocates sit on hold to cancel subscriptions and negotiate lower bills.",
+  "version": "1.0.0",
+  "websiteUrl": "https://humancancel.com",
+  "repository": {
+    "url": "https://github.com/IRL-MCPs/human-cancel-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://humancancel.com/mcp"
+    }
+  ]
+}

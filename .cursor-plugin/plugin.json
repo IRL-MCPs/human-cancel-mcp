@@ -1,0 +1,15 @@
+{
+  "name": "human-cancel",
+  "version": "1.0.0",
+  "description": "Delegate painful phone cancellations and retention negotiations for gyms, cable, telecom, and recurring memberships to trained human operators who deliver a written confirmation number.",
+  "displayName": "HumanCancel",
+  "publisher": "irl-mcps",
+  "homepage": "https://humancancel.com",
+  "repository": "https://github.com/IRL-MCPs/human-cancel-mcp",
+  "logo": "./assets/icon.png",
+  "mcpServers": {
+    "human-cancel": {
+      "url": "https://humancancel.com/mcp"
+    }
+  }
+}
